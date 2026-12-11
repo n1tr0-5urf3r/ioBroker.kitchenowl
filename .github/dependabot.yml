@@ -2,10 +2,11 @@ version: 2
 updates:
   - package-ecosystem: npm
     directory: "/"
+    # Once a month at a randomly picked day and time (UTC), so the ioBroker
+    # adapters do not all hit the registry at the same moment.
     schedule:
-      interval: monthly
-      time: "00:05"
-      timezone: Europe/Berlin
+      interval: cron
+      cronjob: "51 1 19 * *"
     # Let a release sit for a week before opening a PR for it, so a compromised
     # package has time to be caught and pulled.
     cooldown:
@@ -31,9 +32,8 @@ updates:
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
-      interval: monthly
-      time: "00:05"
-      timezone: Europe/Berlin
+      interval: cron
+      cronjob: "2 4 27 * *"
     cooldown:
       default-days: 7
     open-pull-requests-limit: 15
