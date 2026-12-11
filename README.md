@@ -236,7 +236,7 @@ sendTo('kitchenowl.0', 'refresh', {}, result => log(JSON.stringify(result)));
 	The heading has to be present for a release to run at all; without it the
 	script stops with "The changelog placeholder is missing from README.md!".
 -->
-### **WORK IN PROGRESS**
+### 0.0.9 (2026-12-11)
 
 - (n1tr0-5urf3r) Dependencies were updated
 

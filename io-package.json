@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "kitchenowl",
-    "version": "0.0.8",
+    "version": "0.0.9",
     "news": {
+      "0.0.9": {
+        "en": "Dependencies were updated",
+        "de": "Abhängigkeiten wurden geändert",
+        "ru": "Зависимости обновлены",
+        "pt": "Dependências atualizadas",
+        "nl": "Afhankelijkheden zijn bijgewerkt",
+        "fr": "Les dépendances ont été mises à jour",
+        "it": "Dipendenze aggiornate",
+        "es": "Se actualizaron las dependencias",
+        "pl": "Zależności zostały zaktualizowane",
+        "uk": "Залежності були оновлені",
+        "zh-cn": "依赖关系已更新"
+      },
       "0.0.8": {
         "en": "The name of the photo storage is brought up to date on an upgrade too. It is created outside the sweep over the synced objects, so the previous version corrected every object name except that one\nThe adapter is built with TypeScript 6. `npm run check:next` type-checks it with TypeScript 7 as well, so the move to the native compiler is a known quantity by the time the tooling around it can follow",
         "de": "Bei einem Upgrade wird auch der Name des Fotospeichers aktualisiert. Es wurde außerhalb der synchronisierten Objekte erstellt, daher korrigierte die Vorgängerversion alle Objektnamen.\nDer Adapter basiert auf TypeScript 6. `npm run check:next` prüft es auch mit TypeScript 7, sodass der Wechsel zum nativen Compiler bekannt ist, bis die Tools folgen können",
@@ -80,19 +93,6 @@
         "pl": "Obciążenia przedmiotów nie powtarzają już obiektu pełnej kategorii i wewnętrznej księgowości KitchenOwl, co zmniejsza stan katalogu 800 przedmiotów gospodarstwa domowego z około 290 kB do 56 kB\nUsunięto domowy stan json, który powtarzał tylko stany obok niego",
         "uk": "Корисні навантаження на предмети більше не повторюють об'єкт повної категорії та внутрішню бухгалтерію KitchenOwl, що скорочує стан каталогу домашнього господарства з 800 предметами приблизно з 290 кБ до 56 кБ\nВидалено побутовий стан json, який повторював лише стану поруч",
         "zh-cn": "物品的有效载荷不再重复整个类别的对象和 KitchenOwl 的内部簿记，后者将 800 件物品家庭的目录状态从大约 290 kB 缩减到 56 kB\n删除了家庭 json 状态，它只重复了旁边的状态"
-      },
-      "0.0.2": {
-        "en": "Fixed a retry delay that was not cancelled when the adapter shut down\nThe compiled output is part of the repository again, so installing from a GitHub URL works\nTranslated the admin interface into the remaining languages\nRaised the requirements to Node.js 22.19 and admin 7.6.20\nReleases are published automatically from CI",
-        "de": "Fehler behoben, der beim Abschalten des Adapters nicht storniert wurde\nDie kompilierte Ausgabe ist wieder Teil des Repositorys, also via GitHub-URL\nDas Admin-Interface in die übrigen Sprachen übersetzt\nAnforderungen auf Node.js 22.19 und Admin 7.6.20 erhöht\nReleases erscheinen automatisch von CI",
-        "ru": "Исправлена задержка повторной попытки, которая не была отменена при выключении адаптера\nСкомпилированный результат снова является частью репозитория, поэтому установка с URL-адреса GitHub работает\nПеревел интерфейс администратора на остальные языки\nПовысили требования к Node.js 22.19 и admin 7.6.20\nРелизы публикуются автоматически из CI",
-        "pt": "Corrigido um atraso de nova tentativa ao desligar o adaptador\nA saída compilada é parte do repositório, então instalar de um URL do GitHub funciona\nTraduziu a interface admin para os demais idiomas\nRequisitos elevados para Node.js 22.19 e admin 7.6.20\nAs versões são publicadas automaticamente pelo CI",
-        "nl": "Er is een vertraging opgelost die niet werd geannuleerd toen de adapter werd uitgeschakeld\nDe gecompileerde uitvoer maakt weer deel uit van de repository, dus installeren via een GitHub-URL werkt\nDe beheerinterface vertaald naar de overige talen\nDe vereisten zijn verhoogd naar Node.js 22.19 en admin 7.6.20\nPublicaties worden automatisch gepubliceerd door CI",
-        "fr": "Correction d'un délai de réessai non annulé à l'arrêt de l'adaptateur\nLa sortie compilée fait à nouveau partie du dépôt, donc l'installation à partir d'une URL GitHub fonctionne\nA traduit l'interface d'administration dans les autres langues\nLes exigences ont été augmentées à Node.js 22.19 et admin 7.6.20\nLes sorties sont publiées automatiquement par CI",
-        "it": "Risolto un ritardo non annullato allo spegnimento dell'adattatore\nL'output è di nuovo nel repository, quindi l'installazione da un URL GitHub funziona\nHa tradotto l'interfaccia admin nelle altre lingue\nAumentato i requisiti a Node.js 22.19 e admin 7.6.20\nLe release sono pubblicate automaticamente da CI",
-        "es": "Se corrigió un retraso de reintento que no se canceló al apagarse el adaptador\nLa salida compilada vuelve a formar parte del repositorio, por lo que instalar desde una URL de GitHub\nTradujo la interfaz de administración al resto de idiomas\nAumentó los requisitos a Node.js 22.19 y admin 7.6.20\nLos lanzamientos se publican automáticamente en CI",
-        "pl": "Naprawiono opóźnienie ponownej próby, które nie zostało anulowane po wyłączeniu adaptera\nSkompilowane dane wyjściowe są ponownie częścią repozytorium, więc instalacja z adresu URL GitHub działa\nPrzetłumaczył interfejs administratora na pozostałe języki\nPodniesiono wymagania do Node.js 22.19 i admin 7.6.20\nWydania są publikowane automatycznie z CI",
-        "uk": "Виправлена затримка повторної спроби, яка не була скасована при вимкненні адаптера\nСкомпільований вихід знову є частиною сховища, тому установка з URL-адреси GitHub працює\nПереклав інтерфейс адміністратора на інші мови\nПідняли вимоги до Node.js 22.19 та адміністратора 7.6.20\nРелізи публікуються автоматично з CI",
-        "zh-cn": "修复了适配器关闭时未取消的重试延迟问题\n编译后的输出又是存储库的一部分，因此可以从 GitHub URL 进行安装\n已将管理界面翻译成其余语言\n将要求提高到 Node.js 22.19 和管理员 7.6.20\n版本从 CI 自动发布"
       }
     },
     "titleLang": {
